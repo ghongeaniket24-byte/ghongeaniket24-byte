@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232f3e,100:0ea5e9&height=200&section=header&text=Aniket%20Ghonge&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Senior%20Supply%20Chain%20Manager%20|%20AI%20%26%20Operations&descSize=18&descAlignY=75" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232f3e,100:0ea5e9&height=200&section=header&text=Aniket%20Ghonge&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Senior%20Supply%20Chain%20Leader%20|%20AI%20%26%20Operations&descSize=18&descAlignY=75" width="100%"/>
 
-### Senior Supply Chain Manager @ Amazon
+### Senior Supply Chain Leader @ Amazon
 
 `Supply Chain` | `AI/ML` | `Operations Research` | `Full-Stack Development` | `Agentic AI`
 
@@ -18,13 +18,13 @@
 
 ## 🚀 About Me
 
-Sr. Supply Chain Manager @ Amazon | Building AI-enabled decision support systems for enterprise logistics | Multi-objective optimization, agentic AI, full-stack applications | PMI Mentorship Director | IEEE Peer Reviewer | Researcher in applied AI for operations
+Sr. Supply Chain Leader @ Amazon | Building AI-enabled decision support systems for enterprise logistics | Multi-objective optimization, agentic AI, full-stack applications | Director of Mentorship Programs, PMI Orange County | IEEE Peer Reviewer | Researcher in applied AI for operations
 
 - 🔭 Currently building **intelligent planning & forecasting systems** for Amazon's shipping network
 - 🧠 Passionate about **applying AI/ML to real-world operations problems** at scale
 - 🏗️ Creator of multiple production internal tools processing millions of data points daily
-- 📝 Published researcher and peer reviewer in operations research & applied AI
-- 🎯 PMI Mentorship Director — guiding the next generation of program/project leaders
+- 📝 Researcher (6 SSRN working papers) and peer reviewer in operations research & applied AI
+- 🎯 Director of Mentorship Programs, PMI Orange County — guiding the next generation of program/project leaders
 
 ---
 
@@ -55,7 +55,7 @@ Sr. Supply Chain Manager @ Amazon | Building AI-enabled decision support systems
 ### 📊 SONAR
 **Shipper ONboarding Analytics & Reporting**
 
-Enterprise-grade dashboard for managing 700+ shipper onboarding operations. Features real-time multi-user collaboration, QxG 52-week forecasting, ASANA integration, interactive maps, and AI-powered data parsing.
+Enterprise-grade dashboard for managing 1,218 shipper onboarding operations. Features real-time multi-user collaboration, QxG 52-week forecasting, ASANA integration, interactive maps, and AI-powered data parsing.
 
 `AWS Lambda` `DynamoDB` `WebSocket` `SheetJS` `Leaflet.js`
 
@@ -97,10 +97,34 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 
 ---
 
+## 📝 Research & Publications
+
+6 SSRN working papers with Anushka Dwivedi · Full list on [aniketghonge.com](https://aniketghonge.com#research)
+
+- [A Two-stage Multi-criteria Decision Framework for Entity Prioritization in Capacity-constrained Networks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559098) — SSRN, Oct 2026
+- [Orchestrating Autonomous AI Agents for Real-Time Decision Support: A Serverless Reference Architecture](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559119) — SSRN, Oct 2026
+- [Quantifying Ranking Robustness Under Parameter Uncertainty: A Monte Carlo Approach to Multi-Criteria Decision Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559120) — SSRN, Oct 2026
+- [Bridging the Implementation Gap: An Engineering Management Framework for Practitioner-Led AI System Development](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559140) — SSRN, Oct 2026
+- [When Domain Experts Build AI: Seven Design Lessons for Practitioner-built Logistics Decision Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559141) — SSRN, Oct 2026
+- [A Multi-Tiered Governance Framework for Autonomous AI Agents in Supply Chain Decision-Making](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7509859) — SSRN, Sep 2026 · Presented at IEEE iGET 2026 (Paper #111)
+- The Golden Zone: Optimizing Warehouse Slotting Under Competing Objectives — INFORMS Transactions on Education, in preparation
+
+---
+
+## 🎤 Speaking
+
+- **DELIVER America 2026** (Oct 7–8, Las Vegas) — Keynote Speaker · Panelist, "The Modern Retail Supply Chain Leader" · Roundtable Leader
+- **Carnegie Mellon Business Technology Group — Foundation to Frontier 2026** (Nov 15, 2026, virtual) — Keynote Speaker (~400 registrations)
+- **INFORMS 2026 Annual Meeting** (Nov 2026, San Francisco) — Presented (TE14 session)
+- **IEEE iGET 2026** — Presented Paper #111
+- **POMS 2027 Annual Conference** (Apr 22–26, 2027, Orlando) — 3 abstracts accepted (presenting 2)
+
+---
+
 ## 📈 At a Glance
 
 - 🏗️ **4 Production Applications** powering Amazon's shipping operations
-- 📦 **700+ Shippers** managed through intelligent automation
+- 📦 **1,218 Shippers** managed through intelligent automation
 - 🤖 **21 ML Models** for volume forecasting
 - ⚡ **5 AWS Lambda Functions** running automated data pipelines
 - 📊 **1M+ data points** processed daily across systems
@@ -112,10 +136,10 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 
 | Role | Organization |
 |------|-------------|
-| 🎯 **Mentorship Director** | Project Management Institute (PMI) |
+| 🎯 **Director of Mentorship Programs** | PMI Orange County |
 | 📝 **Peer Reviewer** | IEEE — Applied AI & Operations Research |
 | 🔬 **Researcher** | Multi-objective optimization for logistics |
-| 🏢 **Sr. Supply Chain Manager** | Amazon — Ship with Amazon |
+| 🏢 **Sr. Supply Chain Leader** | Amazon — Ship with Amazon |
 
 ---
 
