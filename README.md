@@ -137,7 +137,7 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 | Role | Organization |
 |------|-------------|
 | 🎯 **Director of Mentorship Programs** | PMI Orange County |
-| 📝 **Peer Reviewer — 14 reviews** | IEEE — SAC Awards (10) + conference papers (4) |
+| 📝 **Peer Reviewer — 18 reviews** | IEEE — SAC Awards (10) + conference papers (8) |
 | 🔬 **Researcher** | Multi-objective optimization for logistics |
 | 🏢 **Sr. Supply Chain Leader** | Amazon — Ship with Amazon |
 
