@@ -9,6 +9,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aniketghonge/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/ghongeaniket24-byte)
+[![Book a Meeting](https://img.shields.io/badge/Book_a_Meeting-15_min-0ea5e9?style=for-the-badge&logo=calendly)](https://calendly.com/aniketghonge/intro-call-speaking-collaboration)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=ghongeaniket24-byte&color=0ea5e9&style=flat-square&label=Profile+Views)
 
@@ -97,6 +98,13 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 
 ---
 
+## 🌐 Public Projects
+
+- [Slotting Optimizer](https://github.com/ghongeaniket24-byte/slotting-app) — Warehouse slotting optimization model for SMB, Mid-Market, and Enterprise shippers. [Try the live app ↗](https://slotting-app-cyan.vercel.app)
+- [Plantline Ops](https://github.com/ghongeaniket24-byte/mfg_startup) — Manufacturing CRM startup app. [Try the live app ↗](https://mfgstartup.vercel.app)
+
+---
+
 ## 📝 Research & Publications
 
 6 SSRN working papers with Anushka Dwivedi · Full list on [aniketghonge.com](https://aniketghonge.com#research)
@@ -118,6 +126,20 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 - **INFORMS 2026 Annual Meeting** (Nov 2026, San Francisco) — Presented (TE14 session)
 - **IEEE iGET 2026** — Presented Paper #111
 - **POMS 2027 Annual Conference** (Apr 22–26, 2027, Orlando) — 3 abstracts accepted (presenting 2)
+
+---
+
+## 🏆 Awards & Recognition
+
+- **Stevie Awards** — Certificate of Appreciation, 2026 Great Employers (68 reviews judged)
+- **Supply & Demand Chain Executive** — 2027 Pros to Know, Nominee (nominated Nov 2026; winners announced Mar 2027)
+- **Basis Fellowship** — Applicant (submitted Nov 2026)
+
+---
+
+## 🎓 Certifications
+
+PMP · Lean Six Sigma Black Belt (LSSBB) · Certified Six Sigma Green Belt (CSSGB) · AWS AI Practitioner · AWS AI Fundamentals · cGMP
 
 ---
 
