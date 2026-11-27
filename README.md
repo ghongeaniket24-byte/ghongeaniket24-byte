@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232f3e,100:0ea5e9&height=200&section=header&text=Aniket%20Ghonge&fontSize=42&fontColor=ffffff&animation=fadeIn&desc=Senior%20Supply%20Chain%20Leader%20|%20AI%20%26%20Operations&descSize=18&descAlignY=75" width="100%"/>
+<img src="banner-header.png" width="100%"/>
 
 ### Senior Supply Chain Leader @ Amazon
 
@@ -179,7 +179,7 @@ PMP · Lean Six Sigma Black Belt (LSSBB) · Certified Six Sigma Green Belt (CSSG
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:232f3e,100:0ea5e9&height=100&section=footer" width="100%"/>
+<img src="banner-footer.png" width="100%"/>
 
 *"The best way to predict the future is to build it."*
 
