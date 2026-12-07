@@ -100,6 +100,7 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 
 ## 🌐 Public Projects
 
+- [Entity Prioritization Dashboard](https://github.com/ghongeaniket24-byte/entity-priorotization-application) — Interactive artifact for the P1 paper: two-stage multi-criteria entity prioritization across 8 industry modes (synthetic + 7 real-data public datasets), with Monte Carlo validation and an Outcomes tab comparing framework vs volume-only prioritization. [Try the live app ↗](https://fqs34shmhqkm96psfebgdm.streamlit.app)
 - [Slotting Optimizer](https://github.com/ghongeaniket24-byte/slotting-app) — Warehouse slotting optimization model for SMB, Mid-Market, and Enterprise shippers. [Try the live app ↗](https://slotting-app-cyan.vercel.app)
 - [Plantline Ops](https://github.com/ghongeaniket24-byte/mfg_startup) — Manufacturing CRM startup app. [Try the live app ↗](https://mfgstartup.vercel.app)
 
