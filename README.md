@@ -23,8 +23,8 @@ Sr. Supply Chain Leader @ Amazon | Building AI-enabled decision support systems 
 
 - 🔭 Currently building **intelligent planning & forecasting systems** for Amazon's shipping network
 - 🧠 Passionate about **applying AI/ML to real-world operations problems** at scale
-- 🏗️ Creator of multiple production internal tools processing millions of data points daily
-- 📝 Researcher (6 SSRN working papers) and peer reviewer in operations research & applied AI
+- 🏗️ Creator of multiple production internal tools processing large volumes of operational data daily
+- 📝 Researcher (SSRN working papers) and peer reviewer in operations research & applied AI
 - 🎯 Director of Mentorship Programs, PMI Orange County — guiding the next generation of program/project leaders
 
 ---
@@ -54,9 +54,8 @@ Sr. Supply Chain Leader @ Amazon | Building AI-enabled decision support systems 
 <td width="50%">
 
 ### 📊 SONAR
-**Shipper ONboarding Analytics & Reporting**
 
-Enterprise-grade dashboard for managing 1,218 shipper onboarding operations. Features real-time multi-user collaboration, QxG 52-week forecasting, ASANA integration, interactive maps, and AI-powered data parsing.
+Enterprise-grade dashboard for managing 1,000+ customer onboarding operations. Features real-time multi-user collaboration, QxG forecasting, ASANA integration, interactive maps, and AI-powered data parsing.
 
 `AWS Lambda` `DynamoDB` `WebSocket` `SheetJS` `Leaflet.js`
 
@@ -64,9 +63,8 @@ Enterprise-grade dashboard for managing 1,218 shipper onboarding operations. Fea
 <td width="50%">
 
 ### 🔮 SIGNAL
-**Shipper Inbound Generated Analytical Launch Forecasting**
 
-Multi-model ML/statistical forecasting engine with 21 prediction models. Includes XGBoost, Random Forest, KNN similarity, ensemble blending, and automated backtesting across 500+ shippers.
+Multi-model ML/statistical forecasting engine with 21 prediction models. Includes XGBoost, Random Forest, KNN similarity, ensemble blending, and automated backtesting across thousands of customers.
 
 `Machine Learning` `Time Series` `Python` `Chart.js`
 
@@ -76,9 +74,8 @@ Multi-model ML/statistical forecasting engine with 21 prediction models. Include
 <td width="50%">
 
 ### ⚡ SPARK
-**Shipper Prioritization & Ranking Scorecard**
 
-Multi-criteria decision support system with Monte Carlo simulation, cost optimization, and scenario planning. Ranks shippers using configurable weighted algorithms across 15+ dimensions.
+Multi-criteria decision support system with Monte Carlo simulation, cost optimization, and scenario planning. Ranks customers using configurable weighted algorithms across multiple dimensions.
 
 `Monte Carlo` `Optimization` `Redshift` `Data Pipelines`
 
@@ -86,7 +83,6 @@ Multi-criteria decision support system with Monte Carlo simulation, cost optimiz
 <td width="50%">
 
 ### 🧠 SAGE-AI
-**Agent Reports & Development Intelligence**
 
 Meta-platform for monitoring AI agent performance, data pipeline health, anomaly detection, and automated stakeholder digests. Tracks development velocity across all projects.
 
@@ -100,22 +96,22 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 
 ## 🌐 Public Projects
 
-- [Entity Prioritization Dashboard](https://github.com/ghongeaniket24-byte/entity-priorotization-application) — Interactive artifact for the P1 paper: two-stage multi-criteria entity prioritization across 8 industry modes (synthetic + 7 real-data public datasets), with Monte Carlo validation and an Outcomes tab comparing framework vs volume-only prioritization. [Try the live app ↗](https://fqs34shmhqkm96psfebgdm.streamlit.app)
-- [Slotting Optimizer](https://github.com/ghongeaniket24-byte/slotting-app) — Warehouse slotting optimization model for SMB, Mid-Market, and Enterprise shippers. [Try the live app ↗](https://slotting-app-cyan.vercel.app)
+- [Entity Prioritization Dashboard](https://github.com/ghongeaniket24-byte/entity-priorotization-application) — Interactive artifact for the P1 paper: two-stage multi-criteria entity prioritization across multiple industry modes (synthetic + real-data public datasets), with Monte Carlo validation and an Outcomes tab comparing framework vs volume-only prioritization. [Try the live app ↗](https://fqs34shmhqkm96psfebgdm.streamlit.app)
+- [Slotting Optimizer](https://github.com/ghongeaniket24-byte/slotting-app) — Warehouse slotting optimization model for SMB, Mid-Market, and Enterprise customers. [Try the live app ↗](https://slotting-app-cyan.vercel.app)
 - [Plantline Ops](https://github.com/ghongeaniket24-byte/mfg_startup) — Manufacturing CRM startup app. [Try the live app ↗](https://mfgstartup.vercel.app)
 
 ---
 
 ## 📝 Research & Publications
 
-6 SSRN working papers with Anushka Dwivedi · Full list on [aniketghonge.com](https://aniketghonge.com#research)
+SSRN working papers with Anushka Dwivedi · Full list on [aniketghonge.com](https://aniketghonge.com#research)
 
 - [A Two-stage Multi-criteria Decision Framework for Entity Prioritization in Capacity-constrained Networks](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559098) — SSRN, Oct 2026
 - [Orchestrating Autonomous AI Agents for Real-Time Decision Support: A Serverless Reference Architecture](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559119) — SSRN, Oct 2026
 - [Quantifying Ranking Robustness Under Parameter Uncertainty: A Monte Carlo Approach to Multi-Criteria Decision Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559120) — SSRN, Oct 2026
 - [Bridging the Implementation Gap: An Engineering Management Framework for Practitioner-Led AI System Development](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559140) — SSRN, Oct 2026
 - [When Domain Experts Build AI: Seven Design Lessons for Practitioner-built Logistics Decision Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7559141) — SSRN, Oct 2026
-- [A Multi-Tiered Governance Framework for Autonomous AI Agents in Supply Chain Decision-Making](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7509859) — SSRN, Sep 2026 · Presented at IEEE iGET 2026 (Paper #111)
+- [A Multi-Tiered Governance Framework for Autonomous AI Agents in Supply Chain Decision-Making](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7509859) — SSRN, Sep 2026 · Presented at IEEE iGET 2026
 - The Golden Zone: Optimizing Warehouse Slotting Under Competing Objectives — INFORMS Transactions on Education, in preparation
 
 ---
@@ -123,16 +119,16 @@ Meta-platform for monitoring AI agent performance, data pipeline health, anomaly
 ## 🎤 Speaking
 
 - **DELIVER America 2026** (Oct 7–8, Las Vegas) — Keynote Speaker · Panelist, "The Modern Retail Supply Chain Leader" · Roundtable Leader
-- **Carnegie Mellon Business Technology Group — Foundation to Frontier 2026** (Nov 15, 2026, virtual) — Keynote Speaker (~400 registrations)
+- **Carnegie Mellon Business Technology Group — Foundation to Frontier 2026** (Nov 15, 2026, virtual) — Keynote Speaker
 - **INFORMS 2026 Annual Meeting** (Nov 2026, San Francisco) — Presented (TE14 session)
-- **IEEE iGET 2026** — Presented Paper #111
-- **POMS 2027 Annual Conference** (Apr 22–26, 2027, Orlando) — 3 abstracts accepted (presenting 2)
+- **IEEE iGET 2026** — Presented a paper
+- **POMS 2027 Annual Conference** (Apr 22–26, 2027, Orlando) — Abstracts accepted (presenting)
 
 ---
 
 ## 🏆 Awards & Recognition
 
-- **Stevie Awards** — Certificate of Appreciation, 2026 Great Employers (68 reviews judged)
+- **Stevie Awards** — Certificate of Appreciation, 2026 Great Employers
 - **Supply & Demand Chain Executive** — 2027 Pros to Know, Nominee (nominated Nov 2026; winners announced Mar 2027)
 - **Basis Fellowship** — Applicant (submitted Nov 2026)
 
@@ -146,11 +142,10 @@ PMP · Lean Six Sigma Black Belt (LSSBB) · Certified Six Sigma Green Belt (CSSG
 
 ## 📈 At a Glance
 
-- 🏗️ **4 Production Applications** powering Amazon's shipping operations
-- 📦 **1,218 Shippers** managed through intelligent automation
+- 🏗️ **Production applications** powering Amazon's shipping operations
+- 📦 **1,000+ customers** managed through intelligent automation
 - 🤖 **21 ML Models** for volume forecasting
-- ⚡ **5 AWS Lambda Functions** running automated data pipelines
-- 📊 **1M+ data points** processed daily across systems
+- ⚡ **AWS Lambda functions** running automated data pipelines
 - 👥 **Multi-user real-time collaboration** via WebSocket
 
 ---
@@ -160,7 +155,7 @@ PMP · Lean Six Sigma Black Belt (LSSBB) · Certified Six Sigma Green Belt (CSSG
 | Role | Organization |
 |------|-------------|
 | 🎯 **Director of Mentorship Programs** | PMI Orange County |
-| 📝 **Peer Reviewer — 18 reviews** | IEEE — SAC Awards (10) + conference papers (8) |
+| 📝 **Peer Reviewer** | IEEE — SAC Awards + conference papers |
 | 🔬 **Researcher** | Multi-objective optimization for logistics |
 | 🏢 **Sr. Supply Chain Leader** | Amazon — Ship with Amazon |
 
