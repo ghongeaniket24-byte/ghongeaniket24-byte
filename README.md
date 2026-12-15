@@ -155,6 +155,7 @@ PMP · Lean Six Sigma Black Belt (LSSBB) · Certified Six Sigma Green Belt (CSSG
 | Role | Organization |
 |------|-------------|
 | 🎯 **Director of Mentorship Programs** | PMI Orange County |
+| 🚀 **Mentor** | Startup World Cup Mentor Program (Pegasus Tech Ventures) — volunteer mentor to early-stage startups, Dec 2026–Present |
 | 📝 **Peer Reviewer** | IEEE — SAC Awards + conference papers |
 | 🔬 **Researcher** | Multi-objective optimization for logistics |
 | 🏢 **Sr. Supply Chain Leader** | Amazon — Ship with Amazon |
